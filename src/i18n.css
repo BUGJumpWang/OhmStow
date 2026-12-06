@@ -1,0 +1,76 @@
+/* Authored labels can expand in English. Keep controls accessible at narrow widths. */
+html[lang="en-US"] .nav-item > span {
+  min-width: 0;
+  white-space: normal;
+  line-height: 1.4;
+}
+html[lang="en-US"] .page-heading > div,
+.settings-columns > div,
+.settings-form .field,
+.form-grid > *,
+.modal-body {
+  min-width: 0;
+}
+html[lang="en-US"] .field-label,
+html[lang="en-US"] .panel-heading h2,
+html[lang="en-US"] .settings-menu-item strong,
+html[lang="en-US"] .settings-menu-item span {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.modal-footer {
+  flex-wrap: wrap;
+}
+.settings-form select {
+  width: 100%;
+  min-width: 0;
+}
+@media (max-width: 760px) {
+  html[lang="en-US"] .page-heading {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  html[lang="en-US"] .page-heading > div {
+    flex-basis: 100%;
+  }
+  html[lang="en-US"] .banner-actions,
+  html[lang="en-US"] .settings-action-row,
+  html[lang="en-US"] .dictionary-toolbar,
+  html[lang="en-US"] .inventory-toolbar,
+  html[lang="en-US"] .entity-toolbar {
+    flex-wrap: wrap;
+  }
+  html[lang="en-US"] .banner-actions .button,
+  html[lang="en-US"] .settings-action-row .button,
+  html[lang="en-US"] .modal-footer .button {
+    white-space: normal;
+    text-align: center;
+  }
+  html[lang="en-US"] .adjust-kind-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  html[lang="en-US"] .stat-top {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+}
+@media (max-width: 480px) {
+  html[lang="en-US"] .main-content {
+    padding-inline: 12px;
+  }
+  html[lang="en-US"] .settings-section .panel-heading,
+  html[lang="en-US"] .settings-form,
+  html[lang="en-US"] .backup-feature,
+  html[lang="en-US"] .settings-action-row {
+    padding-inline: 14px;
+  }
+  html[lang="en-US"] .backup-feature-icon {
+    display: none;
+  }
+  html[lang="en-US"] .dashboard-side {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  html[lang="en-US"] .modal-footer .footer-hint {
+    flex-basis: 100%;
+  }
+}

@@ -1,0 +1,159 @@
+.nav-item {
+  color: #688298;
+}
+.page-heading p {
+  color: #7d93a7;
+}
+.stat-top {
+  color: #6e879a;
+}
+.stat-sub {
+  color: #8ea4b5;
+}
+.field-label {
+  color: #627f96;
+}
+.field-label small {
+  color: #92aabd;
+}
+.field > input,
+.field > textarea,
+.field > select,
+.select-trigger {
+  color: #56748c;
+}
+.modal-head p {
+  color: #8fa9bd;
+}
+.table-component strong {
+  color: #46657f;
+}
+.table-component span {
+  color: #8da3b4;
+}
+.data-table td {
+  color: #657f94;
+}
+.data-table th {
+  color: #7a91a5;
+}
+.field > input::placeholder,
+.field > textarea::placeholder {
+  color: #9cb1c1;
+}
+.empty h3 {
+  color: #718fa5;
+}
+.empty p {
+  color: #94aabc;
+}
+.panel-heading p {
+  color: #93a9ba;
+}
+.shortcut-item strong {
+  color: #6c879c;
+}
+.shortcut-item span {
+  color: #96adbe;
+}
+.status-badge.unknown {
+  color: #ae873f;
+}
+.status-badge.untested {
+  color: #9380ba;
+}
+.status-badge.available {
+  color: #519d7c;
+}
+.status-badge.retest {
+  color: #be8b59;
+}
+.status-badge.suspect {
+  color: #bf8476;
+}
+.status-badge.damaged {
+  color: #c07d89;
+}
+.status-badge.depleted {
+  color: #8da3b4;
+}
+.detail-info-grid strong {
+  color: #7091ab;
+}
+.detail-info-grid span {
+  color: #95afc2;
+}
+.detail-hero h2 {
+  color: #456d8c;
+}
+.detail-hero p {
+  color: #87a5ba;
+}
+.detail-tab-heading {
+  color: #8faec4;
+}
+.preserve-text {
+  color: #829fb5;
+}
+.test-card p {
+  color: #8ca9be;
+}
+.test-card h4 {
+  color: #7596af;
+}
+.test-card p > span {
+  color: #a1bbce;
+}
+.detail-section > .muted {
+  color: #94aec1;
+}
+.settings-menu-item span,
+.path-description,
+.settings-note p {
+  color: #92aabc;
+}
+.data-path code {
+  color: #7d9bb2;
+}
+.entity-card-content h3 {
+  color: #5d7e98;
+}
+.entity-card-content > p {
+  color: #92aabd;
+}
+.dictionary-item strong {
+  color: #6b8da6;
+}
+.button.secondary {
+  color: #7092ac;
+}
+.location-label {
+  color: #7394ad;
+}
+.package-tag {
+  color: #7899b2;
+}
+.timeline-top strong {
+  color: #7a9db7;
+}
+.timeline-item p {
+  color: #98b3c8;
+}
+.test-card-heading time {
+  color: #98b4c8;
+}
+.settings-form .field-label {
+  color: #6e8ca2;
+}
+.image-upload-button span {
+  color: #8aacc5;
+}
+.image-upload-button small {
+  color: #a4bfd2;
+}
+.form-section-heading span {
+  color: #9eb8cb;
+}
+.detail-hero .status-badge {
+  font-size: 9px;
+}

@@ -1,0 +1,126 @@
+.brand > div:last-child {
+  min-width: 0;
+}
+.brand strong {
+  font-size: 23px;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+.brand > div > span {
+  font-size: 9px;
+  letter-spacing: 0.35px;
+  white-space: nowrap;
+}
+.version-note {
+  flex-wrap: wrap;
+  row-gap: 18px;
+}
+.version-note .version-identity {
+  min-width: 0;
+}
+.version-note .version-identity strong {
+  color: #63839a;
+  font-size: 11px;
+  letter-spacing: 0.2px;
+}
+.version-note .version-identity span {
+  color: #819cb0;
+  font-size: 10px;
+}
+.designer-signature {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1px;
+  margin-left: auto;
+  padding: 0 2px 6px 18px;
+  border-left: 1px solid #d5e5f1;
+}
+.version-note .designer-signature-intro {
+  color: #728fa5;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.8px;
+  line-height: 1.2;
+}
+.version-note .designer-signature-name {
+  font-family: "Segoe Script", "Lucida Handwriting", "Brush Script MT", cursive;
+  font-size: 21px;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.7;
+  letter-spacing: -0.8px;
+  color: #327fae;
+  text-shadow: 0 2px 8px #48b5e71c;
+  white-space: nowrap;
+}
+.designer-signature svg {
+  position: absolute;
+  width: 140px;
+  height: 13px;
+  bottom: 0;
+  right: 0;
+  color: #63b2db;
+  opacity: 0.8;
+  pointer-events: none;
+}
+.settings-license-link {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+.settings-license-link .button {
+  font-size: 11px;
+  color: #698ca4;
+}
+.license-dialog .license-summary {
+  color: #607f96;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+.license-dialog details {
+  border: 1px solid #dfebf4;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+.license-dialog summary {
+  cursor: pointer;
+  color: #3e6682;
+  font-size: 13px;
+  padding: 14px;
+  background: #f2f8fc;
+}
+.license-text {
+  margin: 0;
+  padding: 16px;
+  max-height: 280px;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #536e82;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  background: #fbfdff;
+}
+.license-directory {
+  overflow-wrap: anywhere;
+  font-size: 11px;
+  color: #6f8da3;
+  line-height: 1.7;
+}
+@media (max-width: 640px) {
+  .version-note {
+    padding-inline: 4px;
+    gap: 10px;
+  }
+  .designer-signature {
+    padding-left: 12px;
+  }
+  .version-note .designer-signature-name {
+    font-size: 20px;
+  }
+}

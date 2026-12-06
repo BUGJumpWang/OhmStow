@@ -1,0 +1,327 @@
+.deletion-body {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+.deletion-notice {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  border: 1px solid #dfeefa;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #f1f9ff, #f8fcff);
+  padding: 19px;
+  color: #75a7c7;
+}
+.deletion-notice > svg {
+  flex: none;
+  margin-top: 3px;
+}
+.deletion-notice h3 {
+  color: #5d83a0;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.7;
+  margin-bottom: 5px;
+}
+.deletion-notice p,
+.deletion-backup-hint p,
+.deletion-project-warning p {
+  font-size: 11px;
+  line-height: 1.95;
+  color: #829caf;
+}
+.deletion-notice.warning {
+  background: linear-gradient(130deg, #fff7f4, #fffbf9);
+  border-color: #f5ded7;
+  color: #d89983;
+}
+.deletion-notice.warning h3 {
+  color: #b9806e;
+}
+.deletion-notice.warning p {
+  color: #b29488;
+}
+.deletion-notice.success {
+  background: #f1faf6;
+  border-color: #dbeee2;
+  color: #86b69b;
+}
+.deletion-targets {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border: 1px solid #e6eff6;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.deletion-targets li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px 15px;
+  border-bottom: 1px solid #eff4f8;
+}
+.deletion-targets li:last-child {
+  border-bottom: 0;
+}
+.deletion-targets li > div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.deletion-targets strong {
+  font-size: 12px;
+  color: #63829b;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.deletion-targets code {
+  font-size: 10px;
+  color: #a0b4c4;
+}
+.deletion-targets li > span {
+  font-size: 10px;
+  color: #8da5b7;
+  flex: none;
+}
+.deletion-targets .deletion-more {
+  font-size: 10px;
+  color: #91acbf;
+  background: #f8fbfd;
+  justify-content: center;
+}
+.deletion-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.deletion-summary span {
+  font-size: 10px;
+  padding: 6px 9px;
+  border-radius: 6px;
+  background: #f1f7fc;
+  color: #8aa7bb;
+}
+.deletion-help {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  color: #93acbf;
+  font-size: 10px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.deletion-help svg {
+  flex: none;
+  margin-top: 3px;
+}
+.deletion-backup-hint,
+.deletion-project-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid #e4eef6;
+  border-radius: 10px;
+  background: #f6fbff;
+  color: #8eb4ce;
+}
+.deletion-backup-hint svg,
+.deletion-project-warning svg {
+  flex: none;
+  margin-top: 3px;
+}
+.deletion-project-warning {
+  background: #fffaf0;
+  border-color: #f0e5cd;
+  color: #c1aa7a;
+}
+.deletion-project-warning p {
+  color: #b1a184;
+}
+.deletion-ack {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 11px;
+  line-height: 1.9;
+  color: #9f9089;
+}
+.deletion-ack input {
+  flex: none;
+  margin-top: 4px;
+}
+.deletion-progress {
+  font-size: 11px;
+  color: #7aabc9;
+  line-height: 1.8;
+}
+.deletion-body .field {
+  margin: 0;
+}
+.recycle-bin-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px 19px;
+  margin-bottom: 18px;
+  border: 1px solid #dceaf5;
+  border-radius: 13px;
+  background: #f6fbff;
+  color: #7ca7c5;
+}
+.recycle-bin-notice svg {
+  flex: none;
+  margin-top: 3px;
+}
+.recycle-bin-notice p {
+  font-size: 11px;
+  line-height: 1.9;
+  color: #8da8bd;
+}
+.deleted-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #bf9787;
+  background: #fdf4ee;
+  border: 1px solid #f4e3d8;
+  border-radius: 6px;
+  font-size: 9px;
+  padding: 4px 7px;
+}
+.deleted-meta {
+  font-size: 10px;
+  color: #ad9c92;
+  line-height: 1.8;
+  margin-top: 8px;
+}
+.detail-deleted-note {
+  display: flex;
+  gap: 10px;
+  padding: 13px 15px;
+  margin: 15px 22px 0;
+  background: #fff9f3;
+  border: 1px solid #f0e5d7;
+  border-radius: 10px;
+  font-size: 11px;
+  line-height: 1.8;
+  color: #ad9a87;
+}
+.detail-deleted-note svg {
+  flex: none;
+  margin-top: 2px;
+}
+.recycle-tab {
+  display: flex !important;
+  align-items: center;
+  gap: 6px;
+}
+.row-delete-button {
+  color: #c6a194 !important;
+}
+.permanent-delete-action {
+  font-size: 10px !important;
+  color: #ba8d7c !important;
+}
+.selection-bar.has-selection {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.selection-bar.has-selection > div {
+  flex-wrap: wrap;
+  gap: 9px;
+}
+.settings-deletion-backup {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+  margin: 0 22px 18px;
+  padding: 14px;
+  border: 1px solid #dfeefa;
+  border-radius: 10px;
+  background: #f5faff;
+  color: #7ca7c5;
+}
+.settings-deletion-backup > svg {
+  flex: none;
+  margin-top: 2px;
+}
+.settings-deletion-backup > div {
+  min-width: 0;
+}
+.settings-deletion-backup h3 {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.8;
+  color: #6386a1;
+}
+.settings-deletion-backup p {
+  margin-top: 8px;
+  font-size: 11px;
+  line-height: 1.9;
+  color: #829caf;
+}
+.deletion-backup-path {
+  display: block;
+  min-width: 0;
+  margin-top: 8px;
+  font-size: 11px;
+  color: #7394ad;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  line-height: 1.9;
+  user-select: text;
+}
+.drawer-footer.deletion-drawer-footer {
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.deletion-drawer-footer > .button {
+  font-size: 10px;
+}
+.deletion-drawer-footer > .button:last-child {
+  margin-left: auto;
+}
+@media (max-width: 600px) {
+  .deletion-notice {
+    padding: 15px;
+    gap: 11px;
+  }
+  .deletion-notice h3 {
+    font-size: 12px;
+  }
+  .deletion-notice p {
+    font-size: 10px;
+  }
+  .deletion-targets li {
+    padding: 10px 12px;
+  }
+  .deletion-targets li > span {
+    font-size: 9px;
+  }
+  .deletion-summary span {
+    font-size: 9px;
+  }
+  .deletion-footer {
+    flex-wrap: wrap;
+  }
+  .recycle-bin-notice p {
+    font-size: 10px;
+  }
+  .deletion-ack {
+    font-size: 10px;
+  }
+  .deletion-drawer-footer > .button {
+    font-size: 9px;
+    padding: 9px 11px;
+  }
+  .selection-bar.has-selection .button {
+    font-size: 10px;
+    padding: 8px 11px;
+  }
+}

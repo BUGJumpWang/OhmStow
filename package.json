@@ -1,0 +1,98 @@
+{
+  "name": "ohmstow",
+  "version": "1.3.0",
+  "private": true,
+  "description": "元芯仓 · 本地电子拆件库存管理",
+  "author": "BUGJumpWang",
+  "license": "MIT",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "node scripts/dev.cjs",
+    "dev:web": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && npm run licenses && vite build",
+    "test": "node --test tests/*.test.cjs",
+    "test:ui": "playwright test",
+    "pack": "npm run build && electron-builder --win dir",
+    "dist": "npm run build && electron-builder --win portable",
+    "licenses": "node scripts/licenses.cjs",
+    "licenses:check": "node scripts/licenses.cjs --check"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.8",
+    "exceljs": "^4.4.0",
+    "jszip": "^3.10.1",
+    "lucide-react": "^0.468.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "sql.js": "^1.17.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.1",
+    "electron": "45.6.1",
+    "electron-builder": "^26.0.12",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.2"
+  },
+  "overrides": {
+    "tar": "^8.1.3",
+    "exceljs": {
+      "uuid": "^11.1.0",
+      "unzipper": "0.12.3"
+    }
+  },
+  "build": {
+    "appId": "local.ohmstow.inventory",
+    "productName": "元芯仓",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "asarUnpack": [
+      "node_modules/sql.js/dist/sql-wasm.wasm"
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "artifactName": "OhmStow-${version}-Windows.${ext}",
+      "icon": "assets/icon.ico",
+      "signAndEditExecutable": true
+    },
+    "portable": {
+      "artifactName": "OhmStow-${version}-Windows.exe"
+    },
+    "extraResources": [
+      {
+        "from": "LICENSE",
+        "to": "open-source/LICENSE"
+      },
+      {
+        "from": "NOTICE.md",
+        "to": "open-source/NOTICE.md"
+      },
+      {
+        "from": "THIRD_PARTY_NOTICES.md",
+        "to": "open-source/THIRD_PARTY_NOTICES.md"
+      },
+      {
+        "from": "third-party-licenses",
+        "to": "open-source/third-party-licenses"
+      },
+      {
+        "from": "docs/开源说明.md",
+        "to": "open-source/开源说明.md"
+      }
+    ]
+  }
+}

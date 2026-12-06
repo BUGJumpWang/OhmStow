@@ -1,0 +1,345 @@
+.camera-dialog {
+  z-index: 85;
+  background: #234b6b45;
+  backdrop-filter: blur(8px);
+}
+.camera-dialog .modal {
+  width: 790px;
+  background: linear-gradient(145deg, #fff, #f4fbff);
+  box-shadow: 0 28px 100px #1c3e622c;
+}
+.camera-dialog .modal-head {
+  padding-bottom: 18px;
+}
+.camera-body {
+  padding-top: 20px;
+}
+.camera-device-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.camera-device-icon {
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(145deg, #e1f3ff, #edf8ff);
+  border: 1px solid #dfeefa;
+  border-radius: 12px;
+  color: #75b5df;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.camera-device-field {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.camera-device-field > span {
+  font-size: 10px;
+  color: #7393ab;
+}
+.camera-select-wrap {
+  position: relative;
+}
+.camera-select-wrap select {
+  width: 100%;
+  padding: 10px 32px 10px 12px;
+  appearance: none;
+  border: 1px solid #dcecf7;
+  background: #fff;
+  border-radius: 9px;
+  color: #567f9c;
+  font-size: 12px;
+  min-height: 39px;
+}
+.camera-select-wrap select:disabled {
+  background: #f3f8fc;
+  color: #92aec2;
+}
+.camera-select-wrap > svg {
+  position: absolute;
+  right: 11px;
+  top: 12px;
+  color: #9ebdd2;
+  pointer-events: none;
+}
+.camera-default-indicator {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 9px;
+  color: #7eafc9;
+  white-space: nowrap;
+  align-self: flex-end;
+  padding: 11px 0;
+}
+.camera-device-hint {
+  margin: 10px 0 15px 56px;
+  font-size: 9px;
+  line-height: 1.8;
+  color: #94adc0;
+}
+.camera-stage {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 40%, #274d68, #172d41);
+  height: min(42vh, 400px);
+  min-height: 200px;
+  border: 1px solid #d9eaf6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 0 0 30px #152b4020;
+}
+.camera-stage video,
+.camera-stage > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.camera-stage video[hidden] {
+  display: none;
+}
+.camera-stage-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse at 50% 40%, #eff8ff, #e5f2fc);
+  padding: 30px;
+  text-align: center;
+  color: #8ab9d8;
+  gap: 12px;
+}
+.camera-stage-overlay h3 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #759ab6;
+}
+.camera-stage-overlay p {
+  max-width: 440px;
+  font-size: 11px;
+  line-height: 2;
+  color: #8eacbf;
+}
+.camera-stage-status {
+  position: absolute;
+  top: 14px;
+  left: 15px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 10px;
+  font-size: 9px;
+  border-radius: 7px;
+  background: #1a354c80;
+  backdrop-filter: blur(8px);
+  color: #e1f5ff;
+  border: 1px solid #ffffff26;
+  pointer-events: none;
+}
+.camera-stage-status i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #76d8bb;
+  box-shadow: 0 0 0 3px #76d8bb13;
+}
+.camera-stage-status.frozen i {
+  background: #a9d8f8;
+  box-shadow: none;
+}
+.camera-resolution {
+  position: absolute;
+  bottom: 13px;
+  right: 14px;
+  letter-spacing: 1px;
+  font-size: 9px;
+  color: #d0e8f7;
+  background: #122e4773;
+  border: 1px solid #ffffff18;
+  padding: 5px 8px;
+  border-radius: 5px;
+  pointer-events: none;
+}
+.camera-frame-guide {
+  position: absolute;
+  inset: 23% 27%;
+  pointer-events: none;
+}
+.camera-frame-guide i {
+  position: absolute;
+  display: block;
+  width: 23px;
+  height: 23px;
+  border: 1px solid #ffffff5e;
+}
+.camera-frame-guide i:first-child {
+  top: 0;
+  left: 0;
+  border-bottom: 0;
+  border-right: 0;
+  border-radius: 7px 0 0;
+}
+.camera-frame-guide i:nth-child(2) {
+  right: 0;
+  top: 0;
+  border-bottom: 0;
+  border-left: 0;
+  border-radius: 0 7px 0 0;
+}
+.camera-frame-guide i:nth-child(3) {
+  bottom: 0;
+  left: 0;
+  border-top: 0;
+  border-right: 0;
+  border-radius: 0 0 0 7px;
+}
+.camera-frame-guide i:nth-child(4) {
+  right: 0;
+  bottom: 0;
+  border-top: 0;
+  border-left: 0;
+  border-radius: 0 0 7px;
+}
+.camera-review-message {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: #edf8ff;
+  border: 1px solid #dceefa;
+  border-radius: 9px;
+  padding: 12px 14px;
+  margin-top: 13px;
+  font-size: 10px;
+  color: #719dbd;
+  line-height: 1.8;
+}
+.camera-review-message > svg {
+  color: #74b899;
+}
+.camera-notice {
+  margin: 12px 0 0;
+  padding: 10px 13px;
+  border: 1px solid #f1e7cc;
+  border-radius: 8px;
+  background: #fffbef;
+  color: #b29a6f;
+  font-size: 10px;
+  line-height: 1.9;
+}
+.camera-privacy {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 16px;
+  font-size: 9px;
+  color: #97b1c5;
+  line-height: 1.9;
+}
+.camera-privacy > svg {
+  margin-top: 2px;
+}
+.camera-dialog .camera-footer {
+  justify-content: space-between;
+}
+.camera-footer-actions {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+}
+.camera-shutter {
+  min-width: 110px;
+}
+.camera-upload-button {
+  background: linear-gradient(145deg, #edf8ff, #f7fcff);
+  border-color: #b9daf1;
+}
+.camera-upload-button svg {
+  color: #80b8de;
+}
+@media (max-width: 600px) {
+  .camera-device-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+  }
+  .camera-device-row {
+    gap: 9px;
+    flex-wrap: wrap;
+  }
+  .camera-device-field {
+    flex-basis: calc(100% - 48px);
+  }
+  .camera-default-indicator {
+    margin-left: 45px;
+    padding: 0 0 2px;
+    font-size: 8px;
+  }
+  .camera-device-hint {
+    margin: 8px 0 13px 0;
+    font-size: 8px;
+  }
+  .camera-stage {
+    height: 36vh;
+    min-height: 190px;
+  }
+  .camera-stage-overlay {
+    padding: 20px;
+  }
+  .camera-stage-overlay p {
+    font-size: 10px;
+  }
+  .camera-privacy {
+    font-size: 8px;
+  }
+  .camera-review-message {
+    font-size: 9px;
+  }
+  .camera-stage-status {
+    font-size: 8px;
+    top: 10px;
+    left: 10px;
+  }
+  .camera-resolution {
+    font-size: 8px;
+  }
+  .camera-select-wrap select {
+    font-size: 11px;
+  }
+  .camera-footer .button {
+    font-size: 10px;
+    min-width: 0;
+    padding: 10px 15px;
+  }
+  .camera-device-field > span {
+    font-size: 9px;
+  }
+}
+@media (max-height: 700px) {
+  .camera-stage {
+    height: 34vh;
+    min-height: 155px;
+  }
+  .camera-device-hint {
+    margin-bottom: 10px;
+  }
+  .camera-body {
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+  .camera-privacy {
+    margin-top: 12px;
+  }
+  .camera-dialog .modal-head {
+    padding-top: 18px;
+    padding-bottom: 15px;
+  }
+}
