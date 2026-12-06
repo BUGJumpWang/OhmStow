@@ -1,6 +1,10 @@
 <h1><img src="assets/icon.png" width="48" height="48" alt="OhmStow icon"> 元芯仓 · OhmStow</h1>
 <img src="assets/name-note.svg" alt="（名字随便起的，如遇侵权请联系我更改）" width="308" height="18">
 
+## 项目简介
+
+元芯仓（OhmStow）是一款面向电子拆件、维修与 DIY 工作台的本地电子元件库存管理软件。项目主要使用 TypeScript 和 JavaScript 开发，基于 Electron 与 React 构建，采用 Vite 进行前端构建，并通过 SQL.js 将 SQLite 数据库持久化保存到本地文件。软件支持简体中文和英文界面，日常库存管理无需账号、服务器或云端服务。
+
 ## 先说我为什么要做这个东西
 
 我是一名电子DIY爱好者，然后家里有一堆之前废弃下来的电路板，上面有一堆元件和MCU等，我觉得可以将这些东西拆下来进行循环利用，但是在用LCEDA画电路板的时候，我总是忘记自己都拆下来点什么东西，以及什么能用和不能用，所以我通过vibe coding做了这么一个软件，拆完之后统计记录下来，后续还出什么功能我也不知道，看着弄了，我README甚至都是AI写的
@@ -22,6 +26,10 @@
 - **数据备份与恢复**：可导出结构化 JSON；完整 ZIP 包含数据库、JSON 和全部照片，支持恢复预览、完整性校验及恢复前自动备份。
 - **归档与安全删除**：归档、回收站和恢复相互独立；永久删除仅限回收站逐项确认，必须先成功生成完整恢复 ZIP，失败不删除。
 - **中英文界面**：支持简体中文和 English (US)；首次按 Windows 区域格式选择，保存的偏好优先，切换后重新载入设置页，不翻译已存的用户内容。
+
+## Project Overview
+
+OhmStow is a local desktop inventory manager for salvaged electronic components, repair benches, and DIY workspaces. Written primarily in TypeScript and JavaScript, it is built with Electron and React, uses Vite for frontend builds, and persists its SQLite database to local files through SQL.js. The application supports Simplified Chinese and English, with no account, server, or cloud service required for everyday inventory management.
 
 ## Let me first say why I want to make this thing.
 
