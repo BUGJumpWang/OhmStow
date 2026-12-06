@@ -28,6 +28,30 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Install Electron runtime
+        env:
+          ELECTRON_INSTALL_PLATFORM: win32
+          ELECTRON_INSTALL_ARCH: x64
+          ELECTRON_OVERRIDE_DIST_PATH: ""
+        run: node node_modules/electron/install.js
+
+      - name: Verify Electron runtime
+        shell: pwsh
+        run: |
+          @'
+          const assert = require('node:assert/strict');
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const dist = path.resolve('node_modules/electron/dist');
+          const expected = require('./node_modules/electron/package.json').version;
+          for (const name of ['electron.exe', 'LICENSE', 'LICENSES.chromium.html']) {
+            assert.ok(fs.statSync(path.join(dist, name)).size > 0, name + ' is missing or empty');
+          }
+          const actual = fs.readFileSync(path.join(dist, 'version'), 'utf8').trim().replace(/^v/, '');
+          assert.equal(actual, expected, 'Electron runtime does not match the installed package');
+          console.log('Electron ' + actual + ' runtime and license files are ready.');
+          '@ | node
+
       - name: Build portable EXE
         run: npm run dist -- --x64 --publish never --config.electronDist=node_modules/electron/dist
 
